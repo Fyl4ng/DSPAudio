@@ -1,0 +1,86 @@
+# Build output
+/build/
+/cmake-build-*/
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Static and dynamic libs
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Generated dependency or cache files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+Testing/
+cmake_install.cmake
+
+
+#  IDE / Editor Files
+
+# VSCode
+.vscode/
+.vscode-*
+# JetBrains / CLion
+.idea/
+# Visual Studio
+*.user
+*.suo
+*.vcxproj*
+*.ncb
+*.pdb
+*.ipch
+*.aps
+*.opensdf
+*.VC.db
+
+
+#  System / OS Files
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# =========================
+#  Logs & Temp
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+
+# Ignore external dependencies if you FetchContent them
+/external/
+/third_party/
+
+# Keep source and configs
+!CMakeLists.txt
+!src/**
